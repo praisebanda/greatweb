@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Great Web</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+
+    <nav>
+
+        <div class="logo">GW</div>
+
+        <button id="nav-toggle" class="btn">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <ul id="navlinks">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button id="theme-toggle" class="btn btn-primary">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+
+    </nav>
+
+</header>
+
+<main>
+
+<!-- Hero -->
+
+<section class="hero">
+
+    <div class="hero-text">
+
+        <h1>Hi, we are <span>The Great Web Hut</span></h1>
+
+        <!--<h2>Web Development Student</h2>-->
+
+        <p>
+            We enjoy building modern, responsive websites and for clients using morden technologies.
+        </p>
+
+        <a href="#projects" class="btn btn-primary">
+            View Our Work
+        </a>
+
+    </div>
+
+    <div class="hero-image">
+
+        <!-- Replace this image later with your own:
+             images/ball.png -->
+
+        <img src="https://picsum.photos/500"
+             alt="Blue decorative ball">
+
+    </div>
+
+</section>
+
+<!-- About -->
+
+<section id="about">
+
+    <h2>About Us</h2>
+
+    <p>
+        We are a collective of web developers and we enjoy creating responsive websites using HTML, CSS and JavaScript. 
+    </p>
+
+</section>
+
+<!-- Skills -->
+
+<section id="skills">
+
+    <h2>Skills</h2>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <i class="fa-brands fa-html5"></i>
+            <h3>HTML</h3>
+            <p>Semantic and accessible web pages.</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fa-brands fa-css3-alt"></i>
+            <h3>CSS</h3>
+            <p>Responsive layouts and modern styling.</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fa-brands fa-js"></i>
+            <h3>JavaScript</h3>
+            <p>Interactive web experiences.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Projects -->
+
+<section id="projects">
+
+    <h2>Projects</h2>
+
+    <div class="projects-grid">
+
+        <article class="project-card">
+
+            <img src="https://picsum.photos/500/300?1" alt="Portfolio Project">
+
+            <h3>Portfolio Website</h3>
+
+            <p>
+                Our responsive portfolio built using HTML and CSS.
+            </p>
+
+            <span class="tech-tags">
+                HTML • CSS
+            </span>
+
+        </article>
+
+        <article class="project-card">
+
+            <img src="https://picsum.photos/500/300?2" alt="Registration Form">
+
+            <h3>Inquiry Form</h3>
+
+            <p>
+                A simple registration system demonstrating HTML forms.
+            </p>
+
+            <span class="tech-tags">
+                HTML
+            </span>
+
+        </article>
+
+    </div>
+
+</section>
+
+<!-- Contact -->
+
+<section id="contact">
+
+    <h2>Contact Us</h2>
+
+    <form
+        class="contact-form"
+        action="https://formsubmit.co/praixebanda@gmail.com"
+        method="POST">
+
+        <!-- FormSubmit Settings -->
+        <input type="hidden" name="_subject" value="New Contact Form Submission">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+
+       
+        <input type="hidden" name="_next" value="https://praisebanda.github.io/greatweb/">
+
+        <div class="form-group">
+
+            <label for="name">Full Name</label>
+
+            <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your name"
+                required>
+
+        </div>
+
+        <div class="form-group">
+
+            <label for="email">Email Address</label>
+
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+                required>
+
+        </div>
+
+        <div class="form-group">
+
+            <label for="message">Message</label>
+
+            <textarea
+                id="message"
+                name="message"
+                rows="6"
+                placeholder="Write your message..."
+                required></textarea>
+
+        </div>
+
+        <button type="submit" class="btn btn-primary">
+            <i class="fa-solid fa-paper-plane"></i>
+            Send Message
+        </button>
+
+    </form>
+
+</section>
+</main>
+
+<footer>
+
+    <p>
+        &copy; 2026 Great Web. All Rights Reserved.
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
